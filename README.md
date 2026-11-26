@@ -4,7 +4,7 @@
 
 Red Kitsune is a next-generation, lightweight cybersecurity orchestration tool designed to bridge the gap between administrative command execution and real-time collaboration. Built for security professionals, system administrators, and DevSecOps teams, Red Kitsune serves as a centralized interface that allows users to execute critical security commands and scripts directly from the messaging platforms they already use. By integrating command execution capabilities into Discord, Telegram, Slack, and Google Chat, alongside a dedicated Web Application, Red Kitsune eliminates the friction of switching between terminals and communication channels.
 
-# eamless Multi-Platform Integration
+# Seamless Multi-Platform Integration
 
 The core philosophy of Red Kitsune is accessibility without compromising control. The tool acts as a secure bot or webhook service across popular communication platforms. Whether your team is coordinating an incident response on Slack, managing a community on Discord, or automating alerts via Telegram, Red Kitsune empowers users to trigger commands instantly. This "ChatOps" approach ensures that security operations are collaborative; team members can see command outputs, discuss results, and take immediate action within the same thread. For users requiring a more traditional interface, the included Web App provides a streamlined dashboard for complex command chains and configuration management.
 
