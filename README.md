@@ -1,6 +1,6 @@
 # red-kitsume-v1
 
-
+<div align="center">
 
 
 <img width="360" height="360" alt="kitsu" src="https://github.com/user-attachments/assets/0a545fd1-446d-479f-85fd-a74c8ca79e32" />
@@ -24,6 +24,8 @@
 [![Google Chat](https://img.shields.io/badge/Google%20Chat-Integration-00AC47?style=for-the-badge&logo=googlechat&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
 [![iMessage](https://img.shields.io/badge/iMessage-Integration-34C759?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
 [![GitLab CI](https://img.shields.io/badge/GitLab%20CI-Pipeline-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+
+</div>
 
 Red Kitsune is a next-generation, lightweight cybersecurity orchestration tool designed to bridge the gap between administrative command execution and real-time collaboration. Built for security professionals, system administrators, and DevSecOps teams, Red Kitsune serves as a centralized interface that allows users to execute critical security commands and scripts directly from the messaging platforms they already use. By integrating command execution capabilities into Discord, Telegram, Slack, and Google Chat, alongside a dedicated Web Application, Red Kitsune eliminates the friction of switching between terminals and communication channels.
 
