@@ -4,3 +4,18 @@
 
 
 red-kitsume-v1
+
+
+# How to clone the repo
+```bash
+
+git clone https://github.com/Iankulani/red-kitsume-v1.py
+cd red-kitsume-v1
+```
+
+# How to run
+```bash
+python3 red_kitsume.py
+```
+
+# Star History
