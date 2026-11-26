@@ -5,7 +5,6 @@
 
 <img width="360" height="360" alt="kitsu" src="https://github.com/user-attachments/assets/0a545fd1-446d-479f-85fd-a74c8ca79e32" />
 
-
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/red-kitsume-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/red-kitsume-v1/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/red-kitsume-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/red-kitsume-v1/network)
 [![GitHub watchers](https://img.shields.io/github/watchers/Iankulani/red-kitsume-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/red-kitsume-v1/watchers)
