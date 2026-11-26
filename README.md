@@ -1,6 +1,29 @@
 # red-kitsume-v1
 
+
+
+
 <img width="360" height="360" alt="kitsu" src="https://github.com/user-attachments/assets/0a545fd1-446d-479f-85fd-a74c8ca79e32" />
+
+
+[![GitHub stars](https://img.shields.io/github/stars/Iankulani/red-kitsume-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/red-kitsume-v1/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Iankulani/red-kitsume-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/red-kitsume-v1/network)
+[![GitHub watchers](https://img.shields.io/github/watchers/Iankulani/red-kitsume-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/red-kitsume-v1/watchers)
+[![GitHub contributors](https://img.shields.io/github/contributors/Iankulani/red-kitsume-v1?style=for-the-badge&logo=github)](https://github.com/Iankulani/red-kitsume-v1/graphs/contributors)
+[![GitHub last commit](https://img.shields.io/github/last-commit/Iankulani/red-kitsume-v1?style=for-the-badge&logo=git)](https://github.com/Iankulani/red-kitsume-v1/commits/main)
+[![License](https://img.shields.io/github/license/Iankulani/red-kitsume-v1?style=for-the-badge)](https://github.com/Iankulani/red-kitsume-v1/blob/main/LICENSE)
+[![Python](https://img.shields.io/badge/Python-Programming-blue?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![Docker](https://img.shields.io/badge/Docker-Supported-blue?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![Docker Compose](https://img.shields.io/badge/Docker%20Compose-Supported-blue?style=for-the-badge&logo=docker&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![Bash](https://img.shields.io/badge/Bash-Scripting-black?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![PowerShell](https://img.shields.io/badge/PowerShell-Supported-blue?style=for-the-badge&logo=powershell&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Penetration%20Testing-purple?style=for-the-badge&logo=hackthebox&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![Discord](https://img.shields.io/badge/Discord-Integration-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![Telegram](https://img.shields.io/badge/Telegram-Integration-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![Slack](https://img.shields.io/badge/Slack-Integration-4A154B?style=for-the-badge&logo=slack&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![Google Chat](https://img.shields.io/badge/Google%20Chat-Integration-00AC47?style=for-the-badge&logo=googlechat&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![iMessage](https://img.shields.io/badge/iMessage-Integration-34C759?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
+[![GitLab CI](https://img.shields.io/badge/GitLab%20CI-Pipeline-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://github.com/Iankulani/red-kitsume-v1)
 
 Red Kitsune is a next-generation, lightweight cybersecurity orchestration tool designed to bridge the gap between administrative command execution and real-time collaboration. Built for security professionals, system administrators, and DevSecOps teams, Red Kitsune serves as a centralized interface that allows users to execute critical security commands and scripts directly from the messaging platforms they already use. By integrating command execution capabilities into Discord, Telegram, Slack, and Google Chat, alongside a dedicated Web Application, Red Kitsune eliminates the friction of switching between terminals and communication channels.
 
