@@ -1,0 +1,68 @@
+# ============================================================================
+# RED-KITSUME-V1 - Docker Compose Configuration
+# ============================================================================
+version: "3.9"
+
+services:
+  red-kitsume:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: red-kitsume-v1:latest
+    container_name: red-kitsume-v1
+    restart: unless-stopped
+
+    # Web dashboard + API
+    ports:
+      - "8080:8080"
+
+    # Networking: host mode is required for packet capture (scapy).
+    # Remove this if you only need passive analysis.
+    network_mode: "host"
+
+    # Required capabilities for raw packet capture
+    cap_add:
+      - NET_RAW
+      - NET_ADMIN
+
+    # Persistent data (database, reports, logs)
+    volumes:
+      - red_kitsume_data:/app/.red_kitsume
+      - red_kitsume_reports:/app/red_kitsume_reports
+      - red_kitsume_temp:/app/red_kitsume_temp
+      - ./config.json:/app/.red_kitsume/config.json:ro
+
+    # Environment
+    environment:
+      - TZ=UTC
+      - PYTHONUNBUFFERED=1
+      - PYTHONIOENCODING=utf-8
+      - MPLBACKEND=Agg
+
+    # Resource limits (adjust as needed)
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1G
+        reservations:
+          cpus: "0.5"
+          memory: 256M
+
+    # Logging
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+    # Run the web dashboard by default
+    command: ["web", "--port", "8080"]
+
+volumes:
+  red_kitsume_data:
+    driver: local
+  red_kitsume_reports:
+    driver: local
+  red_kitsume_temp:
+    driver: local

@@ -1,0 +1,48 @@
+{
+    "discord": {
+        "enabled": false,
+        "token": "YOUR_DISCORD_BOT_TOKEN",
+        "channel_id": "YOUR_CHANNEL_ID",
+        "admin_role": "Admin"
+    },
+    "telegram": {
+        "enabled": false,
+        "token": "YOUR_TELEGRAM_BOT_TOKEN",
+        "chat_id": "YOUR_CHAT_ID"
+    },
+    "slack": {
+        "enabled": false,
+        "bot_token": "xoxb-YOUR-BOT-TOKEN",
+        "app_token": "xapp-YOUR-APP-TOKEN",
+        "channel_id": "YOUR_CHANNEL_ID"
+    },
+    "google_chat": {
+        "enabled": false,
+        "credentials": "/path/to/service-account.json",
+        "space_id": "spaces/YOUR_SPACE_ID"
+    },
+    "web": {
+        "enabled": true,
+        "host": "0.0.0.0",
+        "port": 8080,
+        "secret_key": "CHANGE_ME_TO_A_RANDOM_STRING"
+    },
+    "detection": {
+        "auto_block_threshold": 5,
+        "scan_timeout": 30,
+        "monitoring_duration": 60,
+        "threat_sensitivity": "medium",
+        "enable_real_time_monitoring": true,
+        "enable_packet_capture": false
+    },
+    "reports": {
+        "format": "both",
+        "generate_graphics": true,
+        "auto_generate": true
+    },
+    "notifications": {
+        "critical": true,
+        "high": true,
+        "medium": false
+    }
+}
