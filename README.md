@@ -66,6 +66,6 @@ cd red-kitsume-v1
 python3 red_kitsume.py
 ```
 
-# Star History
+# 🌠 Star History
 
 ![Star History](https://shieldcn.dev/chart/github/stars/Iankulani/red-kitsume-v1.svg?theme=violet)
